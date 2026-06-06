@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+httpx
+sentence-transformers
+nltk
+beautifulsoup4
+lxml
